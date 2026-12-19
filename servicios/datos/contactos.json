@@ -1,0 +1,52 @@
+[
+    {
+        "codigo": 1,
+        "nombre": "LUIS CASTILLO",
+        "telefono": "0988786069",
+        "correo": "luisccastillo@gmail.com",
+        "edad": 14,
+        "categoria": "Familia",
+        "favorito": false,
+        "frecuencia_mensual": 4.0
+    },
+    {
+        "codigo": 2,
+        "nombre": "JOSELIN CASTILLO",
+        "telefono": "0989125863",
+        "correo": "joselincastillo@gmail.com",
+        "edad": 7,
+        "categoria": "Familia",
+        "favorito": false,
+        "frecuencia_mensual": 1.0
+    },
+    {
+        "codigo": 3,
+        "nombre": "GLORIA JIMENEZ",
+        "telefono": "0982697326",
+        "correo": "jimnmenez@gmail.com",
+        "edad": 30,
+        "categoria": "Trabajo",
+        "favorito": false,
+        "frecuencia_mensual": 1.0
+    },
+    {
+        "codigo": 4,
+        "nombre": "JOANA BENITÉZ",
+        "telefono": "0985632348",
+        "correo": "joana12be@gmail.com",
+        "edad": 19,
+        "categoria": "Familia",
+        "favorito": false,
+        "frecuencia_mensual": 2.0
+    },
+    {
+        "codigo": 5,
+        "nombre": "MAURICIO LUIS",
+        "telefono": "0912564398",
+        "correo": "mauril2@gmail.com",
+        "edad": 25,
+        "categoria": "Trabajo",
+        "favorito": true,
+        "frecuencia_mensual": 1.0
+    }
+]
